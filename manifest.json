@@ -1,0 +1,9 @@
+{
+  "id": "quick-note",
+  "name": "Quick Note",
+  "version": "1.0.0",
+  "description": "Create timestamped notes quickly with keyboard shortcuts",
+  "author": "Vandrite Team",
+  "authorUrl": "https://github.com/vandrite",
+  "minAppVersion": "0.1.0"
+}

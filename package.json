@@ -1,0 +1,26 @@
+{
+  "name": "vandrite-plugin-quick-note",
+  "version": "1.0.0",
+  "description": "Create timestamped notes quickly with keyboard shortcuts",
+  "main": "main.js",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --outfile=main.js --format=cjs --platform=browser --external:@vandrite/plugin-api",
+    "dev": "esbuild src/main.ts --bundle --outfile=main.js --format=cjs --platform=browser --external:@vandrite/plugin-api --watch",
+    "release": "npm run build && node scripts/release.js"
+  },
+  "keywords": [
+    "vandrite",
+    "plugin",
+    "notes",
+    "productivity"
+  ],
+  "author": "Vandrite Team",
+  "license": "MIT",
+  "devDependencies": {
+    "archiver": "^6.0.0",
+    "esbuild": "^0.20.0"
+  },
+  "dependencies": {
+    "@vandrite/plugin-api": "^0.1.1"
+  }
+}
